@@ -1,0 +1,11 @@
+# --- Search & Navigation ---
+ripgrep
+fd-find
+zoxide
+fzf
+
+# --- Workflow & Multiplexing ---
+tmux
+stow
+
+#sudo dnf install -y $(grep -vE '^\s*#|^\s*$' packages.txt)

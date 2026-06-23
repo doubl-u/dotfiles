@@ -1,0 +1,16 @@
+# Ignore compiled binaries and archives
+*.tar.gz
+*.zip
+binaries/
+
+# Ignore secrets and sensitive data
+.ssh/
+.gnupg/
+.aws/
+.env
+*.pem
+*secret*
+
+# Ignore shell history
+.bash_history
+.zsh_history
